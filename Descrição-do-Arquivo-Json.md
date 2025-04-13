@@ -13,16 +13,28 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 ## Exemplo de Estrutura do Arquivo
 
 [
+
   {
-    "title": "Inception",
-    "year": 2010,
-    "text": "Um ladrão especializado em roubar segredos do subconsciente é oferecido uma chance de redenção.",
-    "image": "assets/inception.jpg"
+
+    "title": "Cidade de Deus",
+
+    "year": 2002,
+
+    "text": "Baseado em fatos reais, o filme retrata a ascensão do crime organizado na favela Cidade de Deus, no Rio de Janeiro, pelas lentes de um jovem fotógrafo.",
+
+    "image": "assets/img/cdd.jpg"
+
   },
+
   {
-    "title": "The Matrix",
-    "year": 1999,
-    "text": "Um hacker descobre uma verdade perturbadora sobre a realidade que ele conhece.",
-    "image": "assets/matrix.jpg"
-  }
-]
+
+    "title": "Central do Brasil",
+
+    "year": 1998,
+
+    "text": "Uma ex-professora e um menino órfão embarcam em uma jornada pelo interior do Brasil em busca do pai do garoto.",
+
+    "image": "assets/img/cdb.jpg"
+
+  },
+
