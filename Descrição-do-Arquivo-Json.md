@@ -15,6 +15,7 @@ image: O caminho para a imagem de capa do filme (do tipo String).
  [
 
    {
+
      "title": "Cidade de Deus",
      "year": 2002,
      "text": "Baseado em fatos reais, o filme retrata a ascensão do crime organizado na favela Cidade de Deus, no Rio de Janeiro, pelas lentes de um jovem fotógrafo.",
@@ -25,6 +26,7 @@ image: O caminho para a imagem de capa do filme (do tipo String).
      "year": 1998,
      "text": "Uma ex-professora e um menino órfão embarcam em uma jornada pelo interior do Brasil em busca do pai do garoto.",
      "image": "assets/img/cdb.jpg"
+
    }
 
  ]
