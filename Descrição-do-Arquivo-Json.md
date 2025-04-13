@@ -10,7 +10,9 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 ## Exemplo de Estrutura do Arquivo
 
 [
+
   {
+
     "title": "Cidade de Deus",
     "year": 2002,
     "text": "Baseado em fatos reais, o filme retrata a ascensão do crime organizado na favela Cidade de Deus, no Rio de Janeiro, pelas lentes de um jovem fotógrafo.",
