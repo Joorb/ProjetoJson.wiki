@@ -36,5 +36,6 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 
     "image": "assets/img/cdb.jpg"
 
-  },
+  }
+]
 
