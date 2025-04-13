@@ -13,6 +13,7 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 ## Exemplo de Estrutura do Arquivo
 
  [
+
    {
      "title": "Cidade de Deus",
      "year": 2002,
@@ -25,4 +26,5 @@ image: O caminho para a imagem de capa do filme (do tipo String).
      "text": "Uma ex-professora e um menino órfão embarcam em uma jornada pelo interior do Brasil em busca do pai do garoto.",
      "image": "assets/img/cdb.jpg"
    }
+
  ]
