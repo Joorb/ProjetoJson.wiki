@@ -14,16 +14,16 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 
 <p>[
   <p>{
-    <p>"title": "Cidade de Deus",
-    <p>"year": 2002,
-    <p>"text": "Baseado em fatos reais, o filme retrata a ascensão do crime organizado na favela Cidade de Deus, no Rio de Janeiro, pelas lentes de um jovem fotógrafo.",
-    <p>"image": "assets/img/cdd.jpg"
+    <p>   "title": "Cidade de Deus",
+    <p>   "year": 2002,
+    <p>   "text": "Baseado em fatos reais, o filme retrata a ascensão do crime organizado na favela Cidade de Deus, no Rio de Janeiro, pelas lentes de um jovem fotógrafo.",
+    <p>   "image": "assets/img/cdd.jpg"
   <p>},
   <p>{
-    <p>"title": "Central do Brasil",
-    <p>"year": 1998,
-    <p>"text": "Uma ex-professora e um menino órfão embarcam em uma jornada pelo interior do Brasil em busca do pai do garoto.",
-    <p>"image": "assets/img/cdb.jpg"
+    <p>   "title": "Central do Brasil",
+    <p>   "year": 1998,
+    <p>   "text": "Uma ex-professora e um menino órfão embarcam em uma jornada pelo interior do Brasil em busca do pai do garoto.",
+    <p>   "image": "assets/img/cdb.jpg"
   <p>}
 <p>]
 
