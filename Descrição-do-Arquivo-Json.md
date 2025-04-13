@@ -12,8 +12,8 @@ image: O caminho para a imagem de capa do filme (do tipo String).
 
 ## Exemplo de Estrutura do Arquivo
 
-[
-  {
+<p>[
+  <p>{
 
     "title": "Cidade de Deus",
 
